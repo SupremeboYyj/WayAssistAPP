@@ -1,0 +1,476 @@
+body{
+    background-color:black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow:hidden;
+    color:white;
+    transition:1s;
+
+}
+
+.modal{
+  
+    transition:1s;
+    position:relative;
+    top:20px;
+    right: -20px;
+    border-radius:20px;
+    
+
+
+}
+
+#lighting{
+ background-color:rgb(78, 78, 149);
+ width: 20rem;
+ height: 20rem;
+ border-radius:100%;
+ filter:blur(160px);
+ transition:1s;
+ position:absolute;
+ top:-140px;
+ right:-180px;
+}
+
+
+
+#placed{ 
+    border-radius:20px;
+    width: 700px;
+    height:580px;
+    border:0;
+
+}
+#place{
+    display:none;
+    transition:1s;
+}
+
+.display{
+    display:flex;
+    flex-direction: row;
+    gap:0.5em;
+  
+    transition:1s;
+}
+
+.features{
+    display:flex;
+    flex-direction: column;
+    transition:1s;
+    gap:1em;
+
+}
+#box{
+    display:none;
+    width:20rem;
+    height:10rem;
+    color:white;
+    background-color: rgb(63, 59, 59);
+    border-radius:20px;
+    position:relative;
+    top:20px;
+    right:-40px;
+    transition:1s;
+
+}
+
+#bar{
+
+
+ width:35rem;
+ height:1.5rem;
+ background-color:rgb(11, 47, 43);
+ border-radius:45px;
+ margin:auto;
+ color:rgb(159, 157, 157);
+ border:1px solid rgb(17, 70, 64);
+ position:absolute;
+ bottom:50px;
+ right:45px;
+ transition:1s;
+ padding:  8px;
+ font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ font-size:15px;
+
+
+}
+
+.user-info{
+
+    
+    display:flex;
+    flex-direction: column;
+    gap:1em;
+    transition:1s;
+    position:relative;
+    top:20px;
+    right:-60px;
+
+}
+
+#color{
+
+    color:rgb(78, 78, 149);
+    transition:1s;
+    
+
+}
+
+#time{
+
+    color:mediumspringgreen;
+    transition:1s;
+}
+
+
+#passenger{
+    background-image: url(yasar.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    transition:1s;
+    position:relative;
+    top: 20px;
+    right:-350px;
+    
+}
+
+.display2{
+    display:flex;
+    flex-direction: row;
+    position:absolute;
+    top:20px;
+    transition:1s;
+    
+}
+
+.inputs{
+    display:flex;
+    flex-direction: row;
+    transition:1s;
+}
+
+#microphone{
+    
+    background-image:url(mic.svg);
+    background-position:center;
+    background-size:cover;
+    background-repeat:no-repeat;
+    width:1.5rem;
+    height:1.5rem;
+    position:absolute;
+    bottom:60px;
+    right:65px;
+    transition:1s;
+    
+    
+}
+
+#call-support{
+    display:flex;
+    gap:0.5em;
+    border:1px solid rgb(63, 59, 59);
+    width: 16rem;
+    height:2rem;
+    transition:1s;
+    border-radius:10px;
+    color:white;
+    position:relative;
+    top:80px;
+    right:-58px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#ability{
+    position:relative;
+    top:5px;
+    right:-60px;
+    transition:1s;
+}
+
+#phone{
+    background-image:url(call.svg);
+    background-position:center;
+    background-size:cover;
+    background-repeat:no-repeat;
+    width:1.5rem;
+    height:1.5rem;
+    position:relative;
+    top:2px;
+    right:-58px;
+
+
+}
+
+#feat{
+    display:flex; 
+    gap:1em;
+    position:absolute;
+    top:120px;
+    right:90px;
+    transition:1s;
+}
+
+#message{
+
+    border:1px solid rgb(63, 59, 59);
+    width: 2rem;
+    height:2rem;
+    border-radius:10px; 
+    position:relative;
+    top:80px;
+    right:-58px;
+    transition:1s;
+  
+}
+
+#chat{
+    background-image: url(chat.svg);
+    background-position:center;
+    background-size:cover;
+    background-repeat:no-repeat;
+    width:1em;
+    height:1em;
+    position:relative;
+    top:90px;
+    right:-18px;
+    transition:1s;
+}
+
+#user{
+    display:flex;
+    flex-direction: column;
+    transition:1s;
+}
+
+#name{
+    position:relative;
+    top:40px; 
+    right:-379px; 
+    font-size:18px;
+    transition:1s;
+
+}
+
+#title{
+    font-size:20px;
+    transition:1s;
+}
+
+#notify{
+    background-image:url(notification.svg);
+    background-position:center;
+    background-size:cover;
+    background-repeat:no-repeat;
+    width:1.5rem;
+    height:1.5rem;
+    position:relative;
+    top:2px;
+    right:-58px;
+
+
+}
+
+#notif{
+    display:flex;
+    gap:0.5em;
+    border:1px solid rgb(63, 59, 59);
+    width: 14rem;
+    height:2rem;
+    transition:1s;
+    border-radius:10px;
+    color:white;
+    position:relative;
+    top:80px;
+    right:-58px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#mph{
+    display:flex;
+    flex-direction: column;
+    gap:0.5em;
+    border:1px solid rgb(63, 59, 59);
+    background-color:rgb(63, 59, 59);
+    width: 8rem;
+    height:4rem;
+    border-radius:10px;
+    
+    text-align:center;
+    transition:1s; 
+
+
+}
+
+#rate{
+
+    display:flex;
+    flex-direction: column;
+    gap:0.5em;
+    border:1px solid rgb(63, 59, 59);
+    background-color:rgb(63, 59, 59);
+    width: 8rem;
+    height:4rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition:1s;
+    border-radius:10px;
+   
+    text-align:center;
+
+}
+#number{
+
+    color:rgb(86, 86, 166);;
+    font-size:25px;
+    transition:1s;
+}
+
+#abrev{
+    
+    font-size:15px;
+    transition:1s;
+}
+
+
+
+
+#star{
+
+    background-image:url(star.svg);
+    background-position:center;
+    background-size:cover;
+    background-repeat:no-repeat;
+    width:2rem;
+    height:2rem; 
+    position:relative;
+    right:-48px;
+    transition:1s;
+
+
+}
+
+.car{
+
+    background-color:rgb(63, 59, 59);
+    width:35rem;
+    height:10rem;
+    border-radius:20px;
+    position:absolute;
+    bottom: 120px;
+    right:60px;
+    transition:1s;
+    
+}
+
+#car-feature{
+
+    color:white;
+    background-image: url(bmw.png); 
+    background-position:center;
+    background-size:cover;
+    background-repeat:no-repeat;
+    width: 8rem;
+    height:8rem;
+    position:relative;
+    right:-200px;
+    top:20px;
+    transition:1s;
+
+    
+}
+
+#ontheroad{
+
+    background-color:rgb(63, 59, 59);
+    background-color:rgb(63, 59, 59);
+    width: 8rem;
+    height:4rem;
+    border-radius:10px;
+    transition:1s;
+    
+}
+
+.system{
+    display:flex;
+    flex-direction: row;
+    gap:4em;
+    position:absolute;
+    bottom:315px;
+    right:100px;
+    transition:1s;
+}
+
+
+@media (min-width: 1900px) {
+
+    .modal{
+        width: 1000px;
+        height:900px;
+        transition:1s;
+    }
+
+    #placed{
+        width:700px;
+        height:860px;
+        position:absolute;
+
+        transition:1s;
+
+    }
+
+    .display{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        transition:1s;
+    }
+
+    #lighting{
+        position:absolute;
+        top:-100px;
+        right:-100px;
+    }
+
+    .display2{
+        position:absolute;
+        right:410px;
+        transition:1s; 
+
+    }
+
+    .system{
+
+        position:absolute;
+        gap:5em;
+        right:68px;
+        bottom:580px;
+
+    }
+
+    .car{
+        position:absolute;
+        bottom: 200px;
+        width:35rem;
+        height:20rem;
+    }
+
+    #car-feature{
+        width: 15rem;
+        height:15rem;
+        position:relative;
+        right:-160px;
+        top:40px;
+    }
+
+   
+
+
+
+
+}
+
